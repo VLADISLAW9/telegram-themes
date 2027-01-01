@@ -1,0 +1,567 @@
+# Claude for Telegram iOS
+# Adapted from Dark Shell; Claude-inspired palette.
+# Source: https://github.com/maximilionus/telegram-dark-shell
+# MIT License
+#
+# Copyright (c) 2020-2025 maximilionus
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+
+name: Claude
+basedOn: night
+dark: true
+intro:
+  statusBar: white
+  primaryText: faf9f5
+  accentText: ffa987
+  disabledText: 827f76
+  startButton: ffa987
+  dot: 827f76
+passcode:
+  bg:
+    top: 262624
+    bottom: 262624
+  button: 353532
+root:
+  statusBar: white
+  tabBar:
+    background: 262624
+    separator: 42413d
+    icon: a29f96
+    selectedIcon: ffa987
+    text: a29f96
+    selectedText: ffa987
+    badgeBackground: df8967
+    badgeStroke: df8967
+    badgeText: 262624
+  navBar:
+    button: faf9f5
+    disabledButton: 827f76
+    primaryText: faf9f5
+    secondaryText: c4bfb4
+    control: faf9f5
+    accentText: ffa987
+    background: 262624
+    opaqueBackground: 262624
+    separator: 42413d
+    badgeFill: df8967
+    badgeStroke: df8967
+    badgeText: 262624
+    segmentedBg: 353532
+    segmentedFg: 514039
+    segmentedText: faf9f5
+    segmentedDivider: 42413d
+    clearButtonBackground: 353532
+    clearButtonForeground: e8e4db
+  searchBar:
+    background: 262624
+    accent: ffa987
+    inputFill: 353532
+    inputText: faf9f5
+    inputPlaceholderText: a29f96
+    inputIcon: a29f96
+    inputClearButton: a29f96
+    separator: 42413d
+  keyboard: dark
+list:
+  blocksBg: 262624
+  plainBg: 262624
+  primaryText: faf9f5
+  secondaryText: c4bfb4
+  disabledText: 827f76
+  accent: ffa987
+  highlighted: e8e4db
+  destructive: ff9385
+  placeholderText: a29f96
+  itemBlocksBg: 302f2c
+  itemHighlightedBg: 514039
+  blocksSeparator: 42413d
+  plainSeparator: 42413d
+  disclosureArrow: a29f96
+  sectionHeaderText: a29f96
+  freeText: c4bfb4
+  freeTextError: ff9385
+  freeTextSuccess: e8e4db
+  freeMonoIcon: a29f96
+  switch:
+    frame: 514039
+    handle: faf9f5
+    content: a29f96
+    positive: e8e4db
+    negative: 514039
+  disclosureActions:
+    neutral1:
+      bg: 514039
+      fg: faf9f5
+    neutral2:
+      bg: 655148
+      fg: faf9f5
+    destructive:
+      bg: e8e4db
+      fg: 262624
+    constructive:
+      bg: e8e4db
+      fg: 262624
+    accent:
+      bg: e8e4db
+      fg: 262624
+    warning:
+      bg: e8e4db
+      fg: 262624
+    inactive:
+      bg: 42413d
+      fg: faf9f5
+  check:
+    bg: faf9f5
+    stroke: faf9f5
+    fg: 827f76
+  controlSecondary: a29f96
+  freeInputField:
+    bg: 353532
+    stroke: 42413d
+    placeholder: a29f96
+    primary: faf9f5
+    control: c4bfb4
+  mediaPlaceholder: 42413d
+  scrollIndicator: 66faf9f5
+  pageIndicatorInactive: 827f76
+  inputClearButton: a29f96
+  itemBarChart:
+    color1: e8e4db
+    color2: a29f96
+    color3: 655148
+  itemInputField:
+    bg: 353532
+    stroke: 42413d
+    placeholder: a29f96
+    primary: faf9f5
+    control: c4bfb4
+  modalBlocksBg: 302f2c
+  modalPlainBg: 302f2c
+  itemModalBlocksBg: 353532
+  freePlainInputField:
+    bg: 353532
+    stroke: 42413d
+    placeholder: a29f96
+    primary: faf9f5
+    control: c4bfb4
+  paymentOption:
+    inactiveFill: 514039
+    inactiveForeground: e8e4db
+    activeFill: ffa987
+    activeForeground: 262624
+chatList:
+  bg: 262624
+  itemSeparator: 393835
+  itemBg: 262624
+  pinnedItemBg: 2d2c29
+  itemHighlightedBg: 353532
+  pinnedItemHighlightedBg: 353532
+  itemSelectedBg: 514039
+  title: faf9f5
+  secretTitle: faf9f5
+  dateText: a29f96
+  authorName: faf9f5
+  messageText: c4bfb4
+  messageHighlightedText: faf9f5
+  messageDraftText: ffa987
+  checkmark: ffa987
+  pendingIndicator: a29f96
+  failedFill: ff9385
+  failedFg: 262624
+  muteIcon: a29f96
+  unreadBadgeActiveBg: df8967
+  unreadBadgeActiveText: 262624
+  unreadBadgeInactiveBg: bcb7ad
+  unreadBadgeInactiveText: 262624
+  reactionBadgeActiveBg: df8967
+  pinnedBadge: df8967
+  pinnedSearchBar: 353532
+  regularSearchBar: 353532
+  sectionHeaderBg: 302f2c
+  sectionHeaderText: c4bfb4
+  verifiedIconBg: ffa987
+  verifiedIconFg: 262624
+  secretIcon: e8e4db
+  pinnedArchiveAvatar:
+    background:
+      top: e8e4db
+      bottom: e8e4db
+    foreground: 262624
+  unpinnedArchiveAvatar:
+    background:
+      top: 514039
+      bottom: 514039
+    foreground: e8e4db
+  onlineDot: ffa987
+  storyUnseen:
+    top: c4bfb4
+    bottom: c4bfb4
+  storyUnseenPrivate:
+    top: c4bfb4
+    bottom: c4bfb4
+  storySeen:
+    top: c4bfb4
+    bottom: c4bfb4
+chat:
+  defaultWallpaper: ff262624
+  animateMessageColors: false
+  message:
+    incoming:
+      bubble:
+        withWp:
+          bg: 353532
+          gradientBg: 353532
+          highlightedBg: 655148
+          stroke: 353532
+          reactionInactiveBg: 20faf9f5
+          reactionInactiveFg: ffa987
+          reactionActiveBg: ffa987
+          reactionActiveFg: 262624
+          reactionInactiveMediaPlaceholder: 20faf9f5
+          reactionActiveMediaPlaceholder: 20262624
+          bgList:
+            0: 353532
+            1: 353532
+            2: 353532
+        withoutWp:
+          bg: 353532
+          gradientBg: 353532
+          highlightedBg: 655148
+          stroke: 353532
+          reactionInactiveBg: 20faf9f5
+          reactionInactiveFg: ffa987
+          reactionActiveBg: ffa987
+          reactionActiveFg: 262624
+          reactionInactiveMediaPlaceholder: 20faf9f5
+          reactionActiveMediaPlaceholder: 20262624
+          bgList:
+            0: 353532
+            1: 353532
+            2: 353532
+      primaryText: faf9f5
+      secondaryText: c4bfb4
+      linkText: ffa987
+      linkHighlight: 30faf9f5
+      scam: ff9385
+      textHighlight: 40faf9f5
+      accentText: ffa987
+      accentControl: ffa987
+      mediaActiveControl: ffa987
+      mediaInactiveControl: a29f96
+      mediaControlInnerBg: 353532
+      pendingActivity: c4bfb4
+      fileTitle: faf9f5
+      fileDescription: c4bfb4
+      fileDuration: c4bfb4
+      mediaPlaceholder: 42413d
+      polls:
+        radioButton: c4bfb4
+        radioProgress: e8e4db
+        highlight: 20faf9f5
+        separator: 42413d
+        bar: e8e4db
+        barIconForeground: 262624
+        barPositive: e8e4db
+        barNegative: a29f96
+      actionButtonsBg:
+        withWp: 353532
+        withoutWp: 353532
+      actionButtonsStroke:
+        withWp: 42413d
+        withoutWp: 42413d
+      actionButtonsText:
+        withWp: e8e4db
+        withoutWp: e8e4db
+      textSelection: 33faf9f5
+      textSelectionKnob: ffa987
+      accentControlDisabled: c4bfb4
+    outgoing:
+      bubble:
+        withWp:
+          bg: 514039
+          gradientBg: 514039
+          highlightedBg: 655148
+          stroke: 514039
+          reactionInactiveBg: 20faf9f5
+          reactionInactiveFg: ffa987
+          reactionActiveBg: ffa987
+          reactionActiveFg: 262624
+          reactionInactiveMediaPlaceholder: 20faf9f5
+          reactionActiveMediaPlaceholder: 20262624
+          bgList:
+            0: 514039
+            1: 514039
+            2: 514039
+        withoutWp:
+          bg: 514039
+          gradientBg: 514039
+          highlightedBg: 655148
+          stroke: 514039
+          reactionInactiveBg: 20faf9f5
+          reactionInactiveFg: ffa987
+          reactionActiveBg: ffa987
+          reactionActiveFg: 262624
+          reactionInactiveMediaPlaceholder: 20faf9f5
+          reactionActiveMediaPlaceholder: 20262624
+          bgList:
+            0: 514039
+            1: 514039
+            2: 514039
+      primaryText: faf9f5
+      secondaryText: c4bfb4
+      linkText: ffa987
+      linkHighlight: 30faf9f5
+      scam: ff9385
+      textHighlight: 40faf9f5
+      accentText: ffa987
+      accentControl: ffa987
+      mediaActiveControl: ffa987
+      mediaInactiveControl: a29f96
+      mediaControlInnerBg: 514039
+      pendingActivity: c4bfb4
+      fileTitle: faf9f5
+      fileDescription: c4bfb4
+      fileDuration: c4bfb4
+      mediaPlaceholder: 42413d
+      polls:
+        radioButton: c4bfb4
+        radioProgress: e8e4db
+        highlight: 20faf9f5
+        separator: 655148
+        bar: e8e4db
+        barIconForeground: 262624
+        barPositive: e8e4db
+        barNegative: a29f96
+      actionButtonsBg:
+        withWp: 353532
+        withoutWp: 353532
+      actionButtonsStroke:
+        withWp: 42413d
+        withoutWp: 42413d
+      actionButtonsText:
+        withWp: e8e4db
+        withoutWp: e8e4db
+      textSelection: 33faf9f5
+      textSelectionKnob: ffa987
+      accentControlDisabled: c4bfb4
+    freeform:
+      withWp:
+        bg: 353532
+        gradientBg: 353532
+        highlightedBg: 514039
+        stroke: 353532
+        reactionInactiveBg: 20faf9f5
+        reactionInactiveFg: ffa987
+        reactionActiveBg: ffa987
+        reactionActiveFg: 262624
+        reactionInactiveMediaPlaceholder: 20faf9f5
+        reactionActiveMediaPlaceholder: 20262624
+        bgList:
+          0: 353532
+          1: 353532
+          2: 353532
+      withoutWp:
+        bg: 353532
+        gradientBg: 353532
+        highlightedBg: 514039
+        stroke: 353532
+        reactionInactiveBg: 20faf9f5
+        reactionInactiveFg: ffa987
+        reactionActiveBg: ffa987
+        reactionActiveFg: 262624
+        reactionInactiveMediaPlaceholder: 20faf9f5
+        reactionActiveMediaPlaceholder: 20262624
+        bgList:
+          0: 353532
+          1: 353532
+          2: 353532
+    infoPrimaryText: faf9f5
+    infoLinkText: ffa987
+    outgoingCheck: ffa987
+    mediaDateAndStatusBg: 99262624
+    mediaDateAndStatusText: faf9f5
+    shareButtonBg:
+      withWp: 353532
+      withoutWp: 353532
+    shareButtonStroke:
+      withWp: 42413d
+      withoutWp: 42413d
+    shareButtonFg:
+      withWp: e8e4db
+      withoutWp: e8e4db
+    mediaOverlayControl:
+      bg: 353532
+      fg: faf9f5
+    selectionControl:
+      bg: e8e4db
+      stroke: e8e4db
+      fg: 262624
+    deliveryFailed:
+      bg: e8e4db
+      fg: 262624
+    mediaHighlightOverlay: 55faf9f5
+    stickerPlaceholder:
+      withWp: 80353532
+      withoutWp: 80353532
+    stickerPlaceholderShimmer:
+      withWp: 14faf9f5
+      withoutWp: 14faf9f5
+  serviceMessage:
+    components:
+      withDefaultWp:
+        bg: 353532
+        primaryText: e8e4db
+        linkHighlight: 30faf9f5
+        scam: ff9385
+        dateFillStatic: 353532
+        dateFillFloat: cc353532
+      withCustomWp:
+        bg: 353532
+        primaryText: e8e4db
+        linkHighlight: 30faf9f5
+        scam: ff9385
+        dateFillStatic: 353532
+        dateFillFloat: cc353532
+    unreadBarBg: 353532
+    unreadBarStroke: 353532
+    unreadBarText: e8e4db
+    dateText:
+      withWp: c4bfb4
+      withoutWp: c4bfb4
+  inputPanel:
+    panelBg: 262624
+    panelSeparator: 42413d
+    panelControlAccent: ffa987
+    panelControl: faf9f5
+    panelControlDisabled: 827f76
+    panelControlDestructive: ff9385
+    inputBg: 353532
+    inputStroke: 42413d
+    inputPlaceholder: a29f96
+    inputText: faf9f5
+    inputControl: c4bfb4
+    actionControlBg: ffa987
+    actionControlFg: 262624
+    primaryText: faf9f5
+    secondaryText: c4bfb4
+    mediaRecordDot: e8e4db
+    mediaRecordControl:
+      button: e8e4db
+      micLevel: 33faf9f5
+      activeIcon: 262624
+    panelBgNoWallpaper: 262624
+    panelControl_v2: faf9f5
+    inputPlaceholder_v2: a29f96
+    inputText_v2: faf9f5
+    inputControl_v2: c4bfb4
+  inputMediaPanel:
+    panelSeparator: 42413d
+    panelIcon: a29f96
+    panelHighlightedIconBg: 514039
+    panelHighlightedIcon: e8e4db
+    panelContentVibrantOverlay: a6faf9f5
+    panelContentControlVibrantOverlay: 80faf9f5
+    panelContentControlVibrantSelection: 26faf9f5
+    panelContentControlOpaqueOverlay: 26faf9f5
+    panelContentControlOpaqueSelection: 26faf9f5
+    panelContentVibrantSearchOverlay: a6faf9f5
+    panelContentVibrantSearchOverlaySelected: e8e4db
+    panelContentVibrantSearchOverlayHighlight: 26faf9f5
+    panelContentOpaqueSearchOverlay: c4bfb4
+    panelContentOpaqueSearchOverlaySelected: e8e4db
+    panelContentOpaqueSearchOverlayHighlight: 26faf9f5
+    stickersBg: 262624
+    stickersSectionText: c4bfb4
+    stickersSearchBg: 353532
+    stickersSearchPlaceholder: a29f96
+    stickersSearchPrimary: faf9f5
+    stickersSearchControl: c4bfb4
+    gifsBg: 262624
+    bg: e6262624
+  inputButtonPanel:
+    panelBg: 262624
+    panelSeparator: 42413d
+    buttonBg: 353532
+    buttonHighlight: 30faf9f5
+    buttonStroke: 42413d
+    buttonHighlightedBg: 514039
+    buttonHighlightedStroke: 655148
+    buttonText: faf9f5
+  historyNav:
+    bg: 353532
+    stroke: 42413d
+    fg: e8e4db
+    badgeBg: df8967
+    badgeStroke: df8967
+    badgeText: 262624
+actionSheet:
+  dim: 99262624
+  bgType: dark
+  opaqueItemBg: 353532
+  itemBg: ee353532
+  opaqueItemHighlightedBg: 514039
+  itemHighlightedBg: 514039
+  opaqueItemSeparator: 42413d
+  standardActionText: e8e4db
+  destructiveActionText: ff9385
+  disabledActionText: 827f76
+  primaryText: faf9f5
+  secondaryText: c4bfb4
+  controlAccent: ffa987
+  inputBg: 302f2c
+  inputHollowBg: 302f2c
+  inputBorder: 42413d
+  inputPlaceholder: a29f96
+  inputText: faf9f5
+  inputClearButton: c4bfb4
+  checkContent: 262624
+contextMenu:
+  dim: 99262624
+  background: ee353532
+  itemSeparator: 42413d
+  sectionSeparator: 262624
+  itemBg: clear
+  itemHighlightedBg: 514039
+  primary: faf9f5
+  secondary: c4bfb4
+  destructive: ff9385
+  badgeFill: df8967
+  badgeForeground: 262624
+  badgeInactiveFill: bcb7ad
+  badgeInactiveForeground: 262624
+  extractedTint: c4bfb4
+notification:
+  bg: 353532
+  primaryText: faf9f5
+  expanded:
+    bgType: dark
+    navBar:
+      background: 262624
+      primaryText: faf9f5
+      control: e8e4db
+      separator: 42413d
+chart:
+  labels: c4bfb4
+  helperLines: 3342413d
+  strongLines: 655148
+  barStrongLines: 827f76
+  detailsText: faf9f5
+  detailsArrow: e8e4db
+  detailsView: 353532
+  rangeViewFrame: 655148
+  rangeViewMarker: e8e4db

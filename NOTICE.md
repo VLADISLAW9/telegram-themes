@@ -2,7 +2,7 @@
 
 ## Dark Shell
 
-Monochrome Graphite is adapted from the iOS theme in:
+Monochrome Graphite and Claude are adapted from the iOS theme in:
 
 https://github.com/maximilionus/telegram-dark-shell
 

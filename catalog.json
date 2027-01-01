@@ -19,6 +19,25 @@
         "badgeBackground": "#FFFFFF",
         "badgeText": "#606060"
       }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "version": "1.0.0",
+      "platform": "ios",
+      "file": "themes/claude/Claude.tgios-theme",
+      "preview": "assets/claude.svg",
+      "description": "Тёплый графит, кремовый текст и терракотовые счётчики в стиле тёмного интерфейса Claude.",
+      "license": "MIT",
+      "basedOn": "night",
+      "colors": {
+        "background": "#262624",
+        "incoming": "#353532",
+        "outgoing": "#514039",
+        "primaryText": "#FAF9F5",
+        "badgeBackground": "#DF8967",
+        "badgeText": "#262624"
+      }
     }
   ]
 }
