@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "themes": [
+    {
+      "id": "monochrome-graphite",
+      "name": "Monochrome Graphite",
+      "version": "1.0.0",
+      "platform": "ios",
+      "file": "themes/monochrome-graphite/Monochrome-Graphite.tgios-theme",
+      "preview": "assets/monochrome-graphite.svg",
+      "description": "Black background, graphite bubbles, white labels and white unread badges with gray digits.",
+      "license": "MIT",
+      "basedOn": "night",
+      "colors": {
+        "background": "#000000",
+        "incoming": "#191919",
+        "outgoing": "#303030",
+        "primaryText": "#FFFFFF",
+        "badgeBackground": "#FFFFFF",
+        "badgeText": "#606060"
+      }
+    }
+  ]
+}
