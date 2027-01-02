@@ -1,5 +1,5 @@
 <h1 align="center">Telegram Themes</h1>
-<p align="center">Minimalist themes for Telegram on iPhone and iPad.</p>
+<p align="center">Minimalist themes for Telegram on iPhone, iPad and Mac.</p>
 
 ![Monochrome Graphite palette illustration showing chat folders, an unread badge and two message bubbles](assets/monochrome-graphite.svg)
 
@@ -15,9 +15,17 @@ A pure black background keeps the chat list and conversations visually connected
 
 The preview above illustrates the palette. Telegram may still show [personal colors and patterns](https://telegram.org/blog/reply-revolution) in names and quoted replies.
 
+## Claude
+
+Warm graphite, cream text and terracotta accents. The iPhone and Mac versions share the same palette.
+
+![Claude palette showing chat folders, an unread badge and message bubbles](assets/claude.svg)
+
+[Download for iPhone and iPad](themes/claude/Claude.tgios-theme?raw=true) · [Download for Mac](themes/claude/Claude.palette?raw=true) · [Palette and installation](themes/claude/README.md)
+
 ## Installation
 
-1. [Download the theme](themes/monochrome-graphite/Monochrome-Graphite.tgios-theme?raw=true) to your iPhone or iPad. If GitHub opens the file page, choose **Download raw file**.
+1. Download the `.tgios-theme` file for your chosen theme to your iPhone or iPad. If GitHub opens the file page, choose **Download raw file**.
 2. Open Telegram and send the file to **Saved Messages** as a document.
 3. Tap the document to preview the theme.
 4. Tap **Apply**.

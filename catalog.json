@@ -23,7 +23,7 @@
     {
       "id": "claude",
       "name": "Claude",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "platform": "ios",
       "file": "themes/claude/Claude.tgios-theme",
       "preview": "assets/claude.svg",
@@ -32,11 +32,11 @@
       "basedOn": "night",
       "colors": {
         "background": "#262624",
-        "incoming": "#353532",
-        "outgoing": "#514039",
-        "primaryText": "#FAF9F5",
-        "badgeBackground": "#DF8967",
-        "badgeText": "#262624"
+        "incoming": "#32322F",
+        "outgoing": "#42413D",
+        "primaryText": "#F5F4ED",
+        "badgeBackground": "#B35638",
+        "badgeText": "#F5F4ED"
       }
     }
   ]

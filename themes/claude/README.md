@@ -1,12 +1,18 @@
 # Claude
 
-Неофициальная тема для Telegram на iPhone и iPad. Тёплый графит, кремовый текст и терракотовые счётчики в стиле тёмного интерфейса Claude.
+Неофициальная тема для Telegram на iPhone, iPad и Mac. Тёплый графит, кремовый текст и терракотовые счётчики в стиле тёмного интерфейса Claude.
 
 ![Иллюстрация палитры и сообщений](../../assets/claude.svg)
 
-Фон — `#262624`, входящие — `#353532`, исходящие — `#514039`, текст — `#FAF9F5`.
-Активные счётчики — `#DF8967`, приглушённые — `#BCB7AD`, ссылки — `#FFA987`.
+Список чатов — `#262624`, фон переписки — `#292927`, входящие — `#32322F`, исходящие — `#42413D`, текст — `#F5F4ED`.
+Активные счётчики — `#B35638`, приглушённые — `#60605C`, ссылки — `#F49B79`.
+
+## iPhone и iPad
 
 Отправьте [Claude.tgios-theme](Claude.tgios-theme?raw=true) документом в «Избранное», откройте его и нажмите «Применить».
 
-Основа — [Monochrome Graphite](../monochrome-graphite/) и [Dark Shell](https://github.com/maximilionus/telegram-dark-shell). [MIT](../../LICENSE).
+## Mac
+
+Скачайте [Claude.palette](Claude.palette?raw=true). В нативном Telegram для macOS откройте «Настройки» → «Оформление». Если темы Claude ещё нет, нажмите «⋯» → «Новая тема» и создайте её. Затем нажмите на её карточку правой кнопкой, откройте редактор, выберите «Загрузить из файла…» и сохраните тему. Формат `.palette` предназначен для нативного Telegram для macOS.
+
+Основа iOS-версии — [Monochrome Graphite](../monochrome-graphite/) и [Dark Shell](https://github.com/maximilionus/telegram-dark-shell). [MIT](../../LICENSE).
